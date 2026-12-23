@@ -1,0 +1,35 @@
+# Jangan upload folder dokumentasi & backend arsip ke GitHub
+docs/
+backend/
+
+# Environment & Secrets
+.env
+*.env
+!.env.example
+
+# Storage & Local DB
+storage/
+*.db
+*.sqlite3
+backups/
+logs/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Node / Frontend
+node_modules/
+frontend/dist/
+frontend/dev-dist/
+playwright-report/
+test-results/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
